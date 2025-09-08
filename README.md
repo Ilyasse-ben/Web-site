@@ -20,7 +20,8 @@ Il a pour objectif d’apprendre les bases de la création d’un site web et de
 
 ## ▶️ Comment lancer le projet
 1. Téléchargez ou clonez ce dépôt :
-   ```bash git clone https://github.com/Ilyasse-ben/simple-website.git
+   ```bash
+   git clone https://github.com/Ilyasse-ben/simple-website.git
 2. Ouvrez le fichier index.html dans votre navigateur (double-cliquez dessus ou faites clic droit → "Ouvrir avec...").
 3. Le site s’affichera directement sans besoin d’installation.
 ## 🛠️ Technologies utilisées
