@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class=" container bg-slate-50">
+    <div>
+        <div id="bar" class="flex flex-row  justify-between">
+            <h1 class="ml-40 mt-5 text-2xl font-bold"> Tailwind css</h1>
+            <ul class="list-none flex flex-row justify-between gap-6 mr-40 mt-5 ">
+                <li class="hover:text-orange-400 hover:underline hover:decoration-solid "><a href="#bod">Portfolio</a></li>
+                <li class="hover:text-orange-400 hover:border-solid hover:underline hover:decoration-solid"><a href="#conclgen">About</a></li>
+                <li class="hover:text-orange-400 hover:border-solid hover:underline hover:decoration-solid"><a href="#contact">Contact</a></li>
+                <li class="hover:text-orange-400 hover:border-solid hover:underline hover:decoration-solid"><a href="#Social">Social</a></li>
+                <button class="bg-orange-400 rounded-xl w-20 "><a href="">Cal Me</a></button>
+            </ul>
+        </div>
+        <div id="bod" class="grid grid-cols-2 mt-40 ml-40 mr-40">
+            <div id="cont" class="mr-4 mt-14">
+                <h1 class="text-3xl font-bold text-black font-serif col-span-1">Rapidly build modern websites without ever leaving your HTML.</h1>
+                <p class=" text-xs mt-4">A utility-first CSS framework packed with classes like flex, pt-4, text-center, and rotate-90 that can be composed to build any 
+                    design, directly in your markup.</p>
+                <button class="bg-orange-400 mt-4 rounded-xl w-32 text-white hover:bg-orange-600 transition duration-100" href="">Get Started</button>
+            </div>
+            <div>
+                <img src="enset.jpg" class=" ml-4 w-full h-80" alt="">
+            </div>
+
+        </div>
+        <div id="conclgen">
+            <div>
+                <h1 class="text-3xl font-bold text-black font-serif col-span-1 text-center mt-20">"Best practices" don’t actually work.</h1>
+                <p class="mx-60 text-sm mt-4  text-center">I’ve written a few thousand words on why traditional “semantic class names” are the reason CSS is hard to maintain, but the truth 
+                    is you’re never going to believe me until you actually try it. If you can suppress the urge to retch long enough to give it a chance, 
+                    I really think you’ll wonder how you ever worked with CSS any other way.</p>
+            </div>
+            <div id="card" class=" ml-40 mr-40 mt-4 grid grid-cols-3 gap-2">
+                <div class="bg-gray-200">
+                    <h1 class="font-bold text-center my-2">Adam Sandler</h1>
+                    <p class="text-xs text-center mx-4">The way I wrote it changed frequently. It’s not a coincidence Tailwind was released the same year. It might look wrong, 
+                        but spend time with it and you’ll realize semantic CSS was a 20-year mistake.</p>
+                </div>
+                <div class="bg-gray-200">
+                    <h1 class="font-bold text-center my-2">Madeline Bauer</h1>
+                    <p class="text-xs text-center mx-4">I have no design skills and with Tailwind I can actually make good looking websites with ease and it’s 
+                        everything I ever wanted in a CSS framework. </p>
+                </div>
+                <div class="bg-gray-200">
+                    <h1 class="font-bold text-center my-2">Marcel Khalifa</h1>
+                    <p class="text-xs text-center mx-4">I started using @tailwindcss. I instantly fell in love with their responsive modifiers, thorough 
+                        documentation, and how easy it was customizing color palettes.</p>
+                </div>
+            </div>
+            <div id="contact" class="mt-6">
+                <div class="bg-orange-400 flex justify-between">
+                    <h1 class=" my-6 ml-40 text-xl font-bold text-white font-serif">Move even faster with Tailwind UI.</h1>
+                    <button class= "my-6 mr-40 bg-white rounded-xl w-24">Start Here</button>
+                </div>
+                <div class="bg-black">
+                    <div class=" mx-40  flex justify-between">
+                        <div class="mt-6 ">
+                            <p class="text-white text-xs">Copyright © 2023, All Rights Reserved</p>
+                            <h1 class="font-bold text-white mt-7">tailwindcss</h1>
+                        
+                        
+                        </div>
+                        
+                        <div class="grid grid-cols-2 mt-6">
+                            <div>
+                                <ul class="mr-6 list-none text-white" >
+                                    <li class="mt-2">Home</li>
+                                    <li class="mt-2">About</li>
+                                    <li class="mt-2">Contact</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <ul class="ml-6 list-none text-white">
+                                    <li class="mt-2">Imprint</li>
+                                    <li class="mt-2">Privacy</li>
+                                    <li class="mt-2">Credits</li>
+                                </ul>
+                             
+                            </div>
+                            
+                        </div>
+                        
+                        <div class="mt-6">
+                            <button class=" bg-white text-sm w-44 text-black rounded-lg">Subscribe to Newsletter</button>
+                            <button class="bg-orange-400 w-14 rounded-lg">Go</button> 
+                        </div>
+                    </div>
+                    <div id="Social" class="flex justify-between mx-40 mt-4">
+                        <div class="flex  gap-3">
+                            <a href="#" class="fa fa-facebook text-white"></a>
+                            <a href="#" class="fa fa-instagram text-white"></a>
+                            <a href="#" class="fa fa-youtube text-white"></a>
+                            <a href="#" class="fa fa-linkedin text-white"></a>
+                            <a href="#" class="fa fa-twitter text-white"></a>
+                        </div>
+                        <p class="text-white">Copyright © 2023, All Rights Reserved</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+</body>
+</html>
